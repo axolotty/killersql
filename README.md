@@ -1,5 +1,7 @@
 # 🗡️ killersql - Tueur de requêtes SQL longues
 
+> **DÉCOMMISSIONNÉ le 20 décembre 2026.** Remplacé par [`sqlkiller`](https://github.com/axolotty/sqlkiller). Code gardé pour mémoire.
+
 ![Bash](https://img.shields.io/badge/Bash-5%2B-informational?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-Debian%2FUbuntu-orange?style=for-the-badge)
